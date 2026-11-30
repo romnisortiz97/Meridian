@@ -165,14 +165,22 @@ https://meridian-blue-one.vercel.app/
 
 ## 10. Partner Feedback
 
-**Date and format:** [in person / video call]
+**Date and format:** [in person]
 
-- "Quote 1"
-- "Quote 2"
+- "This way I don't have keep typing my dang passcode to log in everytime I want to check"
+- "I didn't expect it to be this easy to use"
 
 **What worked:**
+
+Adding assignments was easy
+
 **What didn't / was confusing:**
+
+email feature only works with my email for now because I need to own the domain.
+
 **What they'd want next:**
+
+automatic reminders so they wont have to click "remind" everytime and for the email to work with other emails not just mine
 
 ---
 
