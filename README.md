@@ -172,15 +172,15 @@ https://meridian-blue-one.vercel.app/
 
 **What worked:**
 
-Adding assignments was easy
+ He said that adding assignments was easy.
 
 **What didn't / was confusing:**
 
-email feature only works with my email for now because I need to own the domain.
+He and I noted that the email feature only works with my email for now because I need to own the domain.
 
 **What they'd want next:**
 
-automatic reminders so they wont have to click "remind" everytime and for the email to work with other emails not just mine
+The automatic reminders are what they'd want next, so that they wont have to click "remind" every time to get an email, and for the email to work with other emails not just mine.
 
 ---
 
