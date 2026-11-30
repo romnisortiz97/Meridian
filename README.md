@@ -129,11 +129,20 @@ flowchart TD
 flowchart LR
   U[Student] --> FE[Next.js Front end]
   FE --> API[Next.js API routes]
-  API --> DB[(Turso / SQLite)]
+  API --> DB[(LocalStorage Temporarily)]
   API --> Email[Resend]
   Email --> U
 ```
 
+
+```mermaid
+flowchart LR
+  U[Student] --> FE[Next.js Front end]
+  FE --> API[Next.js API routes]
+  API --> DB[(SQLite (Turso))]
+  API --> Email[Resend]
+  Email --> U
+```
 
 
 ---
