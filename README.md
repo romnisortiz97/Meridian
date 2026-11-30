@@ -134,15 +134,7 @@ flowchart LR
   Email --> U
 ```
 
-
-```mermaid
-flowchart LR
-  U[Student] --> FE[Next.js Front end]
-  FE --> API[Next.js API routes]
-  API --> DB[(SQLite (Turso))]
-  API --> Email[Resend]
-  Email --> U
-```
+LocalStorage will be swapped out for SQLite via Turso in the future.
 
 
 ---
