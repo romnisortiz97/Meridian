@@ -194,4 +194,4 @@ automatic reminders so they wont have to click "remind" everytime and for the em
 
 ## 12. What We Learned
 
-*What you didn't know at first, how you figured it out (which tools, tutorials and AI), where the AI got it wrong, and what you'd do differently.*
+I didn't know how sending an email was going to work or whether it would cost money. I simply asked the AI how I would go about sending emails from my web page and if there was a way to do it for free. I was sent to a program called Resend, which was fairly easy to use since it handled most of the API stuff for me, the only downside was that I had to own a domain to send to other emails other than my own.
